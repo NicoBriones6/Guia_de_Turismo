@@ -8,7 +8,7 @@ android {
     compileSdk 34
 
     defaultConfig {
-        applicationId "com.desafiolatam.listadodetiendas"
+        applicationId "com.nbo.listadodetiendas"
         minSdk 25
         targetSdk 34
         versionCode 1
@@ -33,7 +33,7 @@ android {
     buildFeatures {
         viewBinding true
     }
-    namespace 'com.desafiolatam.listadodetiendas'
+    namespace 'com.nbo.listadodelugares'
 }
 
 dependencies {
@@ -49,5 +49,5 @@ dependencies {
     androidTestImplementation 'androidx.test.espresso:espresso-core:3.6.1'
 
     implementation 'com.github.bumptech.glide:glide:4.16.0'
-    annotationProcessor 'com.github.bumptech.glide:compiler:4.14.1'
+    annotationProcessor 'com.github.bumptech.glide:compiler:4.14.0'
 }

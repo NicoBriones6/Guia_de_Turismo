@@ -8,7 +8,7 @@
     tools:context=".ui.MainActivity">
 
     <androidx.appcompat.widget.AppCompatImageView
-        android:id="@+id/imageViewStore"
+        android:id="@+id/imageViewTurism"
         android:layout_width="match_parent"
         android:layout_height="200dp"
         app:layout_constraintTop_toTopOf="parent"
@@ -19,7 +19,7 @@
         android:id="@+id/scrollViewDetail"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        app:layout_constraintTop_toBottomOf="@id/imageViewStore"
+        app:layout_constraintTop_toBottomOf="@id/imageViewTurism"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintEnd_toEndOf="parent">
 
@@ -31,7 +31,7 @@
             app:layout_constraintEnd_toEndOf="parent">
 
             <androidx.appcompat.widget.AppCompatTextView
-                android:id="@+id/textViewStoreName"
+                android:id="@+id/textViewTurismName"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:text="Nombre Tienda"
@@ -43,46 +43,41 @@
                 app:layout_constraintTop_toTopOf="parent"/>
 
             <androidx.appcompat.widget.AppCompatTextView
-                android:id="@+id/textViewStoreAddress"
+                android:id="@+id/textViewTurismAddress"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:text="Dirección"
+                android:text="Ubicación"
                 android:drawableStart="@drawable/baseline_map_24"
                 android:drawablePadding="10dp"
                 android:textSize="18sp"
                 android:padding="10dp"
-                app:layout_constraintTop_toBottomOf="@id/textViewStoreName"
+                app:layout_constraintTop_toBottomOf="@id/textViewTurismName"
                 app:layout_constraintStart_toStartOf="parent"
                 app:layout_constraintEnd_toEndOf="parent"/>
 
             <androidx.appcompat.widget.AppCompatTextView
-                android:id="@+id/textViewStoreOfficeHours"
+                android:id="@+id/textViewTurismCoord"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:text="Horario de Atención"
-                android:drawableStart="@drawable/outline_watch_later_24"
+                android:text="Coordenadas"
+                android:drawableStart="@drawable/baseline_gps_fixed_24"
                 android:drawablePadding="10dp"
                 android:textSize="18sp"
                 android:padding="10dp"
-                app:layout_constraintTop_toBottomOf="@id/textViewStoreAddress"
+                app:layout_constraintTop_toBottomOf="@id/textViewTurismAddress"
                 app:layout_constraintStart_toStartOf="parent"
                 app:layout_constraintEnd_toEndOf="parent"/>
 
             <androidx.appcompat.widget.AppCompatTextView
-                android:id="@+id/textViewStoreHistory"
+                android:id="@+id/textViewTurismHistory"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:text="Historia"
+                android:text="Descripción"
                 android:textSize="18sp"
                 android:padding="10dp"
-                app:layout_constraintTop_toBottomOf="@id/textViewStoreOfficeHours"
+                app:layout_constraintTop_toBottomOf="@id/textViewTurismCoord"
                 app:layout_constraintStart_toStartOf="parent"
                 app:layout_constraintEnd_toEndOf="parent"/>
-
         </androidx.constraintlayout.widget.ConstraintLayout>
-
     </androidx.core.widget.NestedScrollView>
-
-
-
 </androidx.constraintlayout.widget.ConstraintLayout>

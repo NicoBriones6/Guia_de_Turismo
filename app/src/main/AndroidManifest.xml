@@ -3,7 +3,11 @@
     xmlns:tools="http://schemas.android.com/tools">
 
     <uses-permission android:name="android.permission.INTERNET" />
-
+    <!-- Permiso para ubicación aproximada 
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    //Permiso para ubicación precisa (GPS) 
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    -->
     <application
         android:allowBackup="true"
         android:dataExtractionRules="@xml/data_extraction_rules"
@@ -12,7 +16,7 @@
         android:label="@string/app_name"
         android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
-        android:theme="@style/Theme.ListadoDeTiendas"
+        android:theme="@style/Theme.ListadoDeTurismo"
         tools:targetApi="31">
         <activity
             android:name=".ui.MainActivity"
@@ -25,7 +29,7 @@
 
         </activity>
         <activity
-            android:name=".ui.StoreDetailActivity" />
+            android:name=".ui.TurismDetailActivity" />
 
 
     </application>

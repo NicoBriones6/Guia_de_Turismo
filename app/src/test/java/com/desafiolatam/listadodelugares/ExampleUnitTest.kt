@@ -1,4 +1,4 @@
-package com.desafiolatam.listadodetiendas
+package com.nbo.listadodelugares
 
 import org.junit.Test
 
